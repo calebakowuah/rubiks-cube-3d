@@ -46,7 +46,6 @@ VPython opens the 3D cube in your web browser.
 
 **Buttons pressed during an animation.** Pressing a button while a face was still turning could start a second move on top of the first and leave the cube in an impossible state. A `busy` flag now blocks new commands until the current move has finished.
 
-**Animation speed.** Earlier versions counted animation frames, so the real speed depended on how fast the computer was. This version measures real elapsed time, so each speed setting takes the same time on any machine.
 
 ## Ideas for future work
 
